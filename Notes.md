@@ -35,3 +35,7 @@ Notes of the day.
   * Secured Server: _What is it?_
   * Central Patch Management, TBD
   * 
+
+* Archiving
+  * In - storage
+  * Encrypted disks
