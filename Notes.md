@@ -26,7 +26,12 @@ Notes of the day.
     * Encryption
     * _Is it the same network zone as general management zone?_
 
+* System perf
+  * Pay attention to Chap7-1.5.4
+
 * Security itself
   * Whitelisting of apps
   * IDS on OS needs TBD
   * Secured Server: _What is it?_
+  * Central Patch Management, TBD
+  * 
