@@ -1,3 +1,8 @@
+Todo:
+* Send drawings to Cedric
+* Send wattage, edge switch, 180W
+* Number of used ports
+
 Notes of the day.
 
 * Bandwidth
