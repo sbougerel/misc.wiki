@@ -26,15 +26,17 @@ Notes of the day.
     * Encryption
     * _Is it the same network zone as general management zone?_
 
-* System perf
+* System perf / High Availability
   * Pay attention to Chap7-1.5.4
+    * **No high-availability at DR!**
 
-* Security itself
-  * Whitelisting of apps
+* Security
+  * White-listing of apps
   * IDS on OS needs TBD
   * Secured Server: _What is it?_
   * Central Patch Management, TBD
-  * 
+  * Network zoning to be re-defined for proper separation
+  * **Verify NAC supports patching control / (GPO/AD?) / AV integration**
 
 * Archiving
   * In - storage
