@@ -1,7 +1,8 @@
 Todo:
 * Send drawings to Cedric
-* Send wattage, edge switch, 180W
-* Number of used ports
+  * Send wattage, edge switch, 180W
+  * Number of used ports
+  * Drawings by David
 
 Notes of the day.
 
